@@ -1,0 +1,24 @@
+<?xml version="1.0" ?>
+<!-- Core content types that only accept explicitly listed parents: allow them inside the form -->
+<config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="urn:magento:module:Magento_PageBuilder:etc/content_type.xsd">
+	<type name="column-group">
+		<parents>
+			<parent name="lenys_form" policy="allow"/>
+		</parents>
+	</type>
+	<type name="tabs">
+		<parents>
+			<parent name="lenys_form" policy="allow"/>
+		</parents>
+	</type>
+	<type name="html">
+		<parents>
+			<parent name="lenys_form" policy="allow"/>
+		</parents>
+	</type>
+	<type name="block">
+		<parents>
+			<parent name="lenys_form" policy="allow"/>
+		</parents>
+	</type>
+</config>
