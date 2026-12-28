@@ -20,6 +20,8 @@
 					<item name="value" xsi:type="string">value</item>
 					<item name="placeholder" xsi:type="string">placeholder</item>
 					<item name="required" xsi:type="string">required</item>
+					<item name="checked" xsi:type="string">checked</item>
+					<item name="data-checked" xsi:type="string">data-checked</item>
 					<item name="data-required" xsi:type="string">data-required</item>
 				</item>
 				<item name="label" xsi:type="array">
