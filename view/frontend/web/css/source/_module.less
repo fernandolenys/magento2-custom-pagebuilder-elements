@@ -1,0 +1,62 @@
+//
+//  Lenys_PageBuilderElements - FAQ content type
+//  _____________________________________________
+
+& when (@media-common = true) {
+    .faq-content {
+        border-bottom: 1px solid #d1d1d1;
+        margin-bottom: 10px;
+
+        .faq-question {
+            align-items: center;
+            cursor: pointer;
+            display: flex;
+            justify-content: space-between;
+            padding: 15px 0;
+
+            &-text {
+                margin: 0;
+            }
+
+            &-icon {
+                flex-shrink: 0;
+                height: 10px;
+                margin-left: 15px;
+                position: relative;
+                transition: transform 0.3s ease;
+                width: 10px;
+
+                &:before,
+                &:after {
+                    background-color: #333;
+                    content: '';
+                    position: absolute;
+                }
+
+                &:before {
+                    height: 2px;
+                    left: 0;
+                    top: 4px;
+                    width: 10px;
+                }
+
+                &:after {
+                    height: 10px;
+                    left: 4px;
+                    top: 0;
+                    width: 2px;
+                }
+            }
+
+        }
+
+        &.active .faq-question-icon {
+            transform: rotate(45deg);
+        }
+
+        .faq-answer {
+            display: none;
+            padding: 0 0 15px;
+        }
+    }
+}

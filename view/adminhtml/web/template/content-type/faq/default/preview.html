@@ -1,0 +1,21 @@
+<!-- preview.html -->
+<div class="pagebuilder-content-type pagebuilder-lenys-faq"
+     event="{ mouseover: onMouseOver, mouseout: onMouseOut }, mouseoverBubble: false"
+>
+    <render args="getOptions().template" ></render>
+    <div class="faq-content" attr="data.main.attributes" ko-style="data.main.style" css="data.main.css">
+        <div class="faq-question">
+            <h3 class="faq-question-text"
+                attr="data.question.attributes"
+                data-bind="liveEdit: { field: 'question', placeholder: $t('Question') }">
+            </h3>
+            <span class="faq-question-icon" aria-hidden="true"></span>
+        </div>
+        <div class="faq-answer">
+            <div class="faq-answer-text"
+                 attr="data.answer.attributes"
+                 data-bind="liveEdit: { field: 'answer', placeholder: $t('Answer') }">
+            </div>
+        </div>
+    </div>
+</div>
