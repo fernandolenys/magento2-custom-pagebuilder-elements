@@ -1,6 +1,6 @@
 <?xml version="1.0" ?>
 <config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="urn:magento:module:Magento_PageBuilder:etc/content_type.xsd">
-	<type name="lenys_form" label="Form" menu_section="layout" component="Magento_PageBuilder/js/content-type-collection" preview_component="Lenys_PageBuilderElements/js/content-type/form/preview" master_component="Magento_PageBuilder/js/content-type/master-collection" form="pagebuilder_lenys_form_form" icon="icon-pagebuilder-row" sortOrder="30" translate="label">
+	<type name="lenys_form" label="Form" menu_section="form" component="Magento_PageBuilder/js/content-type-collection" preview_component="Lenys_PageBuilderElements/js/content-type/form/preview" master_component="Magento_PageBuilder/js/content-type/master-collection" form="pagebuilder_lenys_form_form" icon="icon-pagebuilder-row" sortOrder="1" translate="label">
 		<!-- "lenys_form" is not an allowed parent because HTML does not support nested forms -->
 		<parents default_policy="deny">
 			<parent name="root-container" policy="allow"/>
