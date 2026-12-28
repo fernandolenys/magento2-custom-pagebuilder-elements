@@ -8,6 +8,8 @@
 				<item name="input" xsi:type="string">input</item>
 				<item name="label" xsi:type="string">label</item>
 				<item name="textarea" xsi:type="string">textarea</item>
+				<item name="select" xsi:type="string">select</item>
+				<item name="option" xsi:type="string">option</item>
 			</argument>
 			<argument name="attributesAllowedByTags" xsi:type="array">
 				<item name="form" xsi:type="array">
@@ -31,6 +33,17 @@
 					<item name="rows" xsi:type="string">rows</item>
 					<item name="required" xsi:type="string">required</item>
 					<item name="data-required" xsi:type="string">data-required</item>
+				</item>
+				<item name="select" xsi:type="array">
+					<item name="name" xsi:type="string">name</item>
+					<item name="required" xsi:type="string">required</item>
+					<item name="data-placeholder" xsi:type="string">data-placeholder</item>
+					<item name="data-value" xsi:type="string">data-value</item>
+					<item name="data-required" xsi:type="string">data-required</item>
+				</item>
+				<item name="option" xsi:type="array">
+					<item name="value" xsi:type="string">value</item>
+					<item name="selected" xsi:type="string">selected</item>
 				</item>
 				<item name="label" xsi:type="array">
 					<item name="for" xsi:type="string">for</item>

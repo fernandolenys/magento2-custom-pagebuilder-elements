@@ -1,0 +1,13 @@
+<!-- preview.html: the select has no name/required so it never takes part in the admin page form -->
+<div class="pagebuilder-content-type pagebuilder-lenys-form-field"
+     attr="data.main.attributes"
+     ko-style="data.main.style"
+     css="data.main.css"
+     event="{ mouseover: onMouseOver, mouseout: onMouseOut }, mouseoverBubble: false">
+    <render args="getOptions().template"></render>
+    <div class="field-label" css="{'required': data.input.attributes()['data-required'] === 'true'}">
+        <span attr="data.label.attributes"
+              data-bind="liveEdit: { field: 'field_label', placeholder: $t('Label') }"></span>
+    </div>
+    <select class="field-input" tabindex="-1" html="data.input.html"></select>
+</div>
