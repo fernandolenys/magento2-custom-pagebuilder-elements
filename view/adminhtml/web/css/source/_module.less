@@ -13,3 +13,37 @@
         min-height: inherit;
     }
 }
+
+//
+//  Lenys_PageBuilderElements - Form input content types (Page Builder stage)
+//  _____________________________________________
+
+.pagebuilder-content-type.pagebuilder-lenys-form-field {
+    padding: 10px;
+
+    .field-label {
+        font-weight: 600;
+        margin-bottom: 8px;
+
+        > span {
+            display: inline-block;
+            min-width: 40px;
+        }
+
+        &.required:after {
+            color: #e02b27;
+            content: '*';
+            margin-left: 5px;
+        }
+    }
+
+    .field-input {
+        background: #fff;
+        border: 1px solid #c2c2c2;
+        box-sizing: border-box;
+        height: 32px;
+        padding: 0 9px;
+        pointer-events: none;
+        width: 100%;
+    }
+}

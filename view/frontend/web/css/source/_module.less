@@ -60,3 +60,25 @@
         }
     }
 }
+
+//
+//  Lenys_PageBuilderElements - Form input content types
+//  _____________________________________________
+
+& when (@media-common = true) {
+    .lenys-form-field {
+        margin-bottom: 20px;
+
+        > .label {
+            display: inline-block;
+            font-weight: 600;
+            margin-bottom: 8px;
+        }
+
+        &.required > .label:after {
+            color: #e02b27;
+            content: '*';
+            margin-left: 5px;
+        }
+    }
+}

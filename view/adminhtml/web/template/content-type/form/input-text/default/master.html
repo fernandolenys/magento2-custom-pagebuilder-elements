@@ -1,0 +1,15 @@
+<!--master.html-->
+<div attr="data.main.attributes" ko-style="data.main.style" css="data.main.css">
+    <div class="lenys-form-field" css="{'required': data.input.attributes()['data-required'] === 'true'}">
+        <label class="label" if="data.label.html()" attr="{'for': contentType.id}">
+            <span attr="data.label.attributes" html="data.label.html"></span>
+        </label>
+        <div class="control">
+            <input class="input-text"
+                   attr="Object.assign({}, data.input.attributes(), {
+                       id: contentType.id,
+                       required: data.input.attributes()['data-required'] === 'true' ? 'required' : null
+                   })"/>
+        </div>
+    </div>
+</div>
