@@ -7,6 +7,7 @@
 				<item name="form" xsi:type="string">form</item>
 				<item name="input" xsi:type="string">input</item>
 				<item name="label" xsi:type="string">label</item>
+				<item name="textarea" xsi:type="string">textarea</item>
 			</argument>
 			<argument name="attributesAllowedByTags" xsi:type="array">
 				<item name="form" xsi:type="array">
@@ -22,6 +23,13 @@
 					<item name="required" xsi:type="string">required</item>
 					<item name="checked" xsi:type="string">checked</item>
 					<item name="data-checked" xsi:type="string">data-checked</item>
+					<item name="data-required" xsi:type="string">data-required</item>
+				</item>
+				<item name="textarea" xsi:type="array">
+					<item name="name" xsi:type="string">name</item>
+					<item name="placeholder" xsi:type="string">placeholder</item>
+					<item name="rows" xsi:type="string">rows</item>
+					<item name="required" xsi:type="string">required</item>
 					<item name="data-required" xsi:type="string">data-required</item>
 				</item>
 				<item name="label" xsi:type="array">
