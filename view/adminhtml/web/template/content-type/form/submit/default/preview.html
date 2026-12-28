@@ -1,0 +1,12 @@
+<!-- preview.html: uses a div so clicking it never submits the admin page form -->
+<div class="pagebuilder-content-type pagebuilder-lenys-form-submit"
+     attr="data.main.attributes"
+     ko-style="data.main.style"
+     css="data.main.css"
+     event="{ mouseover: onMouseOver, mouseout: onMouseOut }, mouseoverBubble: false">
+    <render args="getOptions().template"></render>
+    <div ko-style="data.button.style" css="data.button.css">
+        <span attr="data.button_text.attributes"
+              data-bind="liveEdit: { field: 'button_text', placeholder: $t('Submit') }"></span>
+    </div>
+</div>
