@@ -15,7 +15,8 @@ define([
     return function (config, element) {
         var $element = $(element),
             $button = $element.find('> .lenys-modal-trigger > button'),
-            $content = $element.find('> .lenys-modal-content');
+            $content = $element.find('> .lenys-modal-content'),
+            autoOpenTimer;
 
         if (!$content.length) {
             return;
@@ -42,7 +43,18 @@ define([
         });
 
         $button.attr('aria-haspopup', 'dialog').on('click', function () {
+            clearTimeout(autoOpenTimer);
             $content.modal('openModal');
         });
+
+        // This widget also runs on the Page Builder stage, in the preview of blocks
+        if ($element.attr('data-auto-open') === 'true' && !$element.closest('.pagebuilder-content-type').length) {
+            autoOpenTimer = setTimeout(function () {
+                // Respect the content types hidden by the "Hide" option
+                if ($element.is(':visible')) {
+                    $content.modal('openModal');
+                }
+            }, (parseFloat($element.attr('data-auto-open-delay')) || 0) * 1000);
+        }
     };
 });
