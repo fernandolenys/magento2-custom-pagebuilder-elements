@@ -67,3 +67,32 @@
         resize: none;
     }
 }
+
+//
+//  Lenys_PageBuilderElements - Modal content type (Page Builder stage)
+//  _____________________________________________
+
+.pagebuilder-content-type.pagebuilder-lenys-modal {
+    min-height: 60px;
+
+    &.empty-container {
+        min-height: 300px;
+
+        // Keep the whole empty area droppable
+        > .element-children {
+            min-height: 240px;
+        }
+    }
+
+    > .lenys-modal-trigger {
+        padding: 10px;
+
+        > .lenys-modal-button {
+            display: inline-block;
+        }
+    }
+
+    &:not(.empty-container) > .element-children {
+        min-height: 60px;
+    }
+}

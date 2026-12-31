@@ -1,0 +1,46 @@
+<?xml version="1.0" ?>
+<config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="urn:magento:module:Magento_PageBuilder:etc/content_type.xsd">
+	<type name="lenys_modal" label="Modal" menu_section="layout" component="Magento_PageBuilder/js/content-type-collection" preview_component="Lenys_PageBuilderElements/js/content-type/modal/preview" master_component="Magento_PageBuilder/js/content-type/master-collection" form="pagebuilder_lenys_modal_form" icon="icon-pagebuilder-banner" sortOrder="30" translate="label">
+		<!-- "lenys_form" is not an allowed parent because the modal content is moved to the end of the page, out of the form -->
+		<parents default_policy="deny">
+			<parent name="root-container" policy="allow"/>
+			<parent name="row" policy="allow"/>
+			<parent name="column" policy="allow"/>
+			<parent name="tab-item" policy="allow"/>
+		</parents>
+		<children default_policy="allow">
+			<child name="row" policy="deny"/>
+			<child name="lenys_modal" policy="deny"/>
+		</children>
+		<appearances>
+			<appearance name="default" default="true" preview_template="Lenys_PageBuilderElements/content-type/modal/default/preview" master_template="Lenys_PageBuilderElements/content-type/modal/default/master" reader="Magento_PageBuilder/js/master-format/read/configurable">
+				<elements>
+					<element name="main">
+						<style name="display" source="display" converter="Magento_PageBuilder/js/converter/style/display" preview_converter="Magento_PageBuilder/js/converter/style/preview/display"/>
+						<style name="margins" storage_key="margins_and_padding" reader="Magento_PageBuilder/js/property/margins" converter="Magento_PageBuilder/js/converter/style/margins"/>
+						<style name="padding" storage_key="margins_and_padding" reader="Magento_PageBuilder/js/property/paddings" converter="Magento_PageBuilder/js/converter/style/paddings"/>
+						<attribute name="name" source="data-content-type"/>
+						<attribute name="appearance" source="data-appearance"/>
+						<attribute name="modal_title" source="data-modal-title"/>
+						<attribute name="modal_type" source="data-modal-type"/>
+						<css name="css_classes"/>
+					</element>
+					<element name="trigger">
+						<style name="text_align" source="text_align"/>
+					</element>
+					<element name="button">
+						<style name="border" source="border_style" converter="Magento_PageBuilder/js/converter/style/border-style"/>
+						<style name="border_color" source="border_color"/>
+						<style name="border_width" source="border_width" converter="Magento_PageBuilder/js/converter/style/border-width"/>
+						<style name="border_radius" source="border_radius" converter="Magento_PageBuilder/js/converter/style/remove-px"/>
+						<static_attribute source="type" value="button"/>
+						<css name="button_type"/>
+					</element>
+					<element name="button_text">
+						<html name="button_text" converter="Magento_PageBuilder/js/converter/html/tag-escaper"/>
+					</element>
+				</elements>
+			</appearance>
+		</appearances>
+	</type>
+</config>

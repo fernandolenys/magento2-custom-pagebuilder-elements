@@ -1,0 +1,29 @@
+<?xml version="1.0" ?>
+<!-- Content types that only accept explicitly listed parents: allow them inside the modal -->
+<config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="urn:magento:module:Magento_PageBuilder:etc/content_type.xsd">
+	<type name="column-group">
+		<parents>
+			<parent name="lenys_modal" policy="allow"/>
+		</parents>
+	</type>
+	<type name="tabs">
+		<parents>
+			<parent name="lenys_modal" policy="allow"/>
+		</parents>
+	</type>
+	<type name="html">
+		<parents>
+			<parent name="lenys_modal" policy="allow"/>
+		</parents>
+	</type>
+	<type name="block">
+		<parents>
+			<parent name="lenys_modal" policy="allow"/>
+		</parents>
+	</type>
+	<type name="lenys_form">
+		<parents>
+			<parent name="lenys_modal" policy="allow"/>
+		</parents>
+	</type>
+</config>

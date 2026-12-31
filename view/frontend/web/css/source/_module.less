@@ -96,3 +96,14 @@
         }
     }
 }
+
+//
+//  Lenys_PageBuilderElements - Modal content type
+//  _____________________________________________
+
+& when (@media-common = true) {
+    // Hidden only until the modal widget moves the content out of the content type
+    [data-content-type='lenys_modal'] > .lenys-modal-content {
+        display: none;
+    }
+}
