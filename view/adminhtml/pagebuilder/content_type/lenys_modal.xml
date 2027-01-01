@@ -23,6 +23,7 @@
 						<attribute name="appearance" source="data-appearance"/>
 						<attribute name="modal_title" source="data-modal-title"/>
 						<attribute name="modal_type" source="data-modal-type"/>
+						<attribute name="show_button" source="data-show-button"/>
 						<attribute name="auto_open" source="data-auto-open"/>
 						<attribute name="auto_open_delay" source="data-auto-open-delay"/>
 						<css name="css_classes"/>
